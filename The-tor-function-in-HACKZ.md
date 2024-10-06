@@ -2,9 +2,9 @@
 
 ## CONTENTS:
 
-1. What is tor
-2. How to install tor with HACKZ
-3. Other information
+### 1. What is tor
+### 2. How to install tor with HACKZ
+### 3. Other information
 
 
 ## # 1:
